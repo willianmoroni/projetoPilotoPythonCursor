@@ -1,0 +1,43 @@
+============================================================
+RELATÓRIO DE VENDAS MENSAIS - 2025
+============================================================
+Total de registros analisados : 320
+Total de unidades vendidas     : 1092
+Receita total (qtd * valor)    : 55998.05
+Receita média por registro     : 174.99
+Mês de maior receita           : 2025-02 (7262.20)
+Mês de menor receita           : 2025-08 (2859.75)
+Mais vendido (unidades)        : Produto D (171 un.)
+Maior receita total            : Produto G (10741.50)
+
+------------------------------------------------------------
+VENDAS POR MÊS
+------------------------------------------------------------
+2025-01 | Registros: 25 | Unidades:  82 | Receita:  4026.50
+2025-02 | Registros: 36 | Unidades: 107 | Receita:  7262.20
+2025-03 | Registros: 33 | Unidades: 101 | Receita:  6070.30
+2025-04 | Registros: 26 | Unidades:  82 | Receita:  4418.25
+2025-05 | Registros: 21 | Unidades:  67 | Receita:  4315.50
+2025-06 | Registros: 23 | Unidades:  78 | Receita:  3708.05
+2025-07 | Registros: 26 | Unidades:  84 | Receita:  4879.75
+2025-08 | Registros: 20 | Unidades:  74 | Receita:  2859.75
+2025-09 | Registros: 25 | Unidades: 102 | Receita:  3654.25
+2025-10 | Registros: 23 | Unidades:  73 | Receita:  4156.75
+2025-11 | Registros: 31 | Unidades: 136 | Receita:  6180.75
+2025-12 | Registros: 31 | Unidades: 106 | Receita:  4466.00
+
+------------------------------------------------------------
+RANKING DE PRODUTOS POR RECEITA (TOP 5)
+------------------------------------------------------------
+1º Produto G | Receita: 10741.50 | Unidades:  35
+2º Produto J | Receita:  7115.50 | Unidades:  75
+3º Produto K | Receita:  7038.00 | Unidades:  39
+4º Produto C | Receita:  6135.00 | Unidades:  41
+5º Produto E | Receita:  4796.00 | Unidades:  22
+
+------------------------------------------------------------
+ARQUIVOS DE GRÁFICOS GERADOS
+------------------------------------------------------------
+- vendas_por_mes.png
+- top5_produtos.png
+============================================================
