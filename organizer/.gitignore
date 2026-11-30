@@ -1,0 +1,14 @@
+# Ambientes virtuais e cache do Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Histórico local gerado pelo modo desfazer
+historico_organizacao.json
+
+# Arquivos temporários ou de sistema
+.DS_Store
+Thumbs.db
+.env
